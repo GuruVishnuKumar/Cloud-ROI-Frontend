@@ -59,7 +59,7 @@ const Footer = () => {
                     </div>
                 </div>
                 <div className="border-t border-slate-200 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
-                    <p className="text-slate-400 text-sm">© 2024 Cloud ROI Optimizer. All rights reserved.</p>
+                    <p className="text-slate-400 text-sm">© 2026 Cloud ROI Optimizer. All rights reserved.</p>
                     <div className="flex space-x-6 mt-4 md:mt-0">
                         <span className="flex items-center text-sm text-slate-500">
                             <div className="w-2 h-2 rounded-full bg-green-500 mr-2"></div>
